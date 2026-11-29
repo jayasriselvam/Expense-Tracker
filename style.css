@@ -1,0 +1,73 @@
+/* Small custom styles on top of Bootstrap */
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.08);
+}
+
+.summary-card {
+  border-left: 4px solid var(--bs-success);
+}
+
+.month-label {
+  min-width: 9rem;
+}
+
+.budget-input {
+  width: 8rem;
+}
+
+/* Fixed-height box so charts don't jump around */
+.chart-box {
+  position: relative;
+  height: 240px;
+}
+
+.chart-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+/* Expense list rows */
+.expense-item {
+  padding: 0.75rem 0.25rem;
+  background: transparent;
+}
+
+.category-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.expense-actions .btn {
+  opacity: 0.6;
+}
+
+.expense-item:hover .expense-actions .btn {
+  opacity: 1;
+}
+
+.expense-editing {
+  background: rgba(25, 135, 84, 0.1);
+  border-radius: 0.5rem;
+}
